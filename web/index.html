@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayesh Vivek Deore — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Jayesh Vivek Deore — Computer Technology Diploma graduate from BVJNIOT College, currently studying at KSE, learning Java Backend, and working as a multi-disciplinary freelancer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <button
+          type="button"
+          class="brand-avatar photo-trigger"
+          aria-label="Open Jayesh Vivek Deore photo"
+          title="Click to view photo"
+        >
+          <img src="assets/jayesh-portrait.jpg" alt="Jayesh Vivek Deore" />
+        </button>
+        <a href="#home" class="brand-text" aria-label="Jayesh Vivek Deore Home">
+          <strong>Jayesh Vivek Deore</strong>
+          <small>Portfolio</small>
+        </a>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#credentials">Education &amp; Focus</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="printBtn">Print Profile</button>
+        <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Computer Engineer &middot; Freelancer
+          </div>
+          <h1>Jayesh Vivek Deore</h1>
+          <p class="hero-subtitle">
+            Computer Engineer &amp; Freelancer &mdash; Focusing on <span>Java Backend Development</span>
+          </p>
+          <p class="hero-description">
+            I completed my Diploma in Computer Technology at <strong>BVJNIOT College</strong> and am currently pursuing further studies at <strong>KSE</strong>. Dedicated to mastering server-side Java architecture while bringing dependable, structured execution to multi-disciplinary freelance projects.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-gold">Contact Me</a>
+            <a href="#about" class="btn btn-hero-outline">About My Journey</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Key Highlights">
+            <div class="metric-item">
+              <span class="metric-label">Diploma</span>
+              <strong class="metric-value">BVJNIOT College</strong>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-label">Current Studies</span>
+              <strong class="metric-value">KSE</strong>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-label">Core Skill Focus</span>
+              <strong class="metric-value">Java Backend</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-card" aria-label="Executive Profile Summary">
+          <div class="profile-card-header">
+            <button
+              type="button"
+              class="profile-avatar photo-trigger"
+              aria-label="Open Jayesh Vivek Deore photo"
+              title="Click to view photo"
+            >
+              <img src="assets/jayesh-portrait.jpg" alt="Jayesh Vivek Deore" />
+            </button>
+            <div>
+              <h2>Executive Summary</h2>
+              <p>Computer Engineer &middot; Freelancer</p>
+            </div>
+          </div>
+
+          <dl class="profile-details">
+            <div class="detail-row">
+              <dt>Full Name</dt>
+              <dd>Jayesh Vivek Deore</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Title</dt>
+              <dd>Computer Engineer &middot; Freelancer</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Prior Education</dt>
+              <dd>Diploma in Computer Technology, BVJNIOT College</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Currently Studying</dt>
+              <dd>KSE</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Primary Focus</dt>
+              <dd><span class="skill-pill">Learning Java Backend</span></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Phone</dt>
+              <dd><a href="tel:+919356940299">9356940299</a></dd>
+            </div>
+            <div class="detail-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:jdeore149@gmail.com">jdeore149@gmail.com</a></dd>
+            </div>
+          </dl>
+
+          <div class="server-status" id="serverStatus">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <span>Java Backend Server: Checking status&hellip;</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">About Me</span>
+          <h2>Academic Rigor Meets Practical Engineering</h2>
+          <p>
+            A grounded technical journey built on computer technology fundamentals and continuous growth in Java backend systems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-narrative card">
+            <h3>Who I Am</h3>
+            <p>
+              I am <strong>Jayesh Vivek Deore</strong>, a technology student and multi-disciplinary freelancer committed to writing clear, reliable, and maintainable software. Having completed my <strong>Diploma in Computer Technology at BVJNIOT College</strong>, I established a strong foundation in programming logic, computer systems, and structured problem-solving.
+            </p>
+            <p>
+              Currently, I am continuing my academic journey at <strong>KSE</strong> while actively focusing on <strong>learning Java Backend development</strong>. I enjoy understanding how applications work under the hood&mdash;from request handling and server architecture to clean API design.
+            </p>
+            <p>
+              As a multi-disciplinary freelancer, I value clear communication, disciplined deadlines, and delivering practical digital solutions tailored to each client's goals.
+            </p>
+
+            <div class="principles-grid">
+              <div class="principle">
+                <h4>Structured Learning</h4>
+                <p>Building strong fundamentals in core Java, OOP, and backend server concepts.</p>
+              </div>
+              <div class="principle">
+                <h4>Dependable Delivery</h4>
+                <p>Professional communication, clean documentation, and consistent follow-through.</p>
+              </div>
+            </div>
+          </article>
+
+          <div id="credentials" class="credentials-stack">
+            <article class="card credential-card">
+              <div class="credential-badge">Current</div>
+              <h3>Studying at KSE</h3>
+              <p class="credential-meta">Higher Education &middot; In Progress</p>
+              <p>
+                Expanding my engineering perspective and deepening my computer science and software development capabilities.
+              </p>
+            </article>
+
+            <article class="card credential-card">
+              <div class="credential-badge credential-badge-done">Completed</div>
+              <h3>Diploma in Computer Technology</h3>
+              <p class="credential-meta">BVJNIOT College</p>
+              <p>
+                Completed formal technical training in computer technology, foundational programming, and software engineering principles.
+              </p>
+            </article>
+
+            <article class="card credential-card">
+              <div class="credential-badge credential-badge-accent">Core Focus</div>
+              <h3>Learning Java Backend</h3>
+              <p class="credential-meta">Server-Side Engineering &amp; Freelance Readiness</p>
+              <p>
+                Developing skills in Core Java, HTTP request handling, REST APIs, and modular backend architecture&mdash;demonstrated by the Java 23 server powering this portfolio.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">Contact</span>
+          <h2>Connect With Me</h2>
+          <p>
+            Available for freelance collaborations, entry-level Java backend opportunities, and technical discussions.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Direct Contact Information</h3>
+            <p class="contact-intro">
+              Reach out directly by phone or email, or send a message using the inquiry form.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Phone Number</span>
+                  <a href="tel:+919356940299" class="method-value">9356940299</a>
+                </div>
+                <button type="button" class="btn btn-outline btn-xs copy-btn" data-copy="9356940299">Copy</button>
+              </div>
+
+              <div class="contact-method">
+                <div>
+                  <span class="method-label">Email Address</span>
+                  <a href="mailto:jdeore149@gmail.com" class="method-value">jdeore149@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn-outline btn-xs copy-btn" data-copy="jdeore149@gmail.com">Copy</button>
+              </div>
+            </div>
+
+            <div class="availability-note">
+              <strong>Availability:</strong> Open to student collaborations &amp; multi-disciplinary freelance projects.
+            </div>
+          </div>
+
+          <form class="contact-form card" id="contactForm" novalidate>
+            <h3>Send an Inquiry</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Freelance project, internship, or inquiry" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="How can we work together?" required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Jayesh Vivek Deore. All rights reserved.</p>
+      <p class="footer-tech">Served by a custom Java 23 HTTP Backend</p>
+    </div>
+  </footer>
+
+  <!-- Click-to-open / Click-to-close Photo Modal -->
+  <div
+    class="photo-modal"
+    id="photoModal"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Portrait of Jayesh Vivek Deore"
+    hidden
+  >
+    <div class="photo-modal-content">
+      <img src="assets/jayesh-portrait.jpg" alt="Portrait of Jayesh Vivek Deore" />
+      <p class="photo-modal-caption">Jayesh Vivek Deore &middot; Click anywhere to close</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
