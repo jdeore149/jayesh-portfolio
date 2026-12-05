@@ -40,14 +40,18 @@ public class SupabaseClient {
     }
 
     public static SupabaseClient fromEnvironment() {
-        Map<String, String> envFile = loadDotEnv(Paths.get(".env"));
-        String url = System.getenv("SUPABASE_URL");
-        String key = System.getenv("SUPABASE_KEY");
-        String table = System.getenv("SUPABASE_TABLE");
-        String adminToken = System.getenv("ADMIN_TOKEN");    
-        if (token == null) token = "";
-        return new SupabaseClient(url, key, table, admintoken);
-    }
+    String url = System.getenv("SUPABASE_URL");
+    String key = System.getenv("SUPABASE_KEY");
+    String table = System.getenv("SUPABASE_TABLE");
+    String token = System.getenv("ADMIN_TOKEN");
+
+    if (url == null) url = "";
+    if (key == null) key = "";
+    if (table == null || table.isBlank()) table = "inquiries";
+    if (token == null) token = "";
+
+    return new SupabaseClient(url, key, table, token);
+}
 
     public boolean isConfigured() {
         if (supabaseUrl.isBlank() || supabaseKey.isBlank()) {
