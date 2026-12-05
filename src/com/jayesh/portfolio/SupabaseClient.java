@@ -44,9 +44,8 @@ public class SupabaseClient {
         String url = System.getenv("SUPABASE_URL");
         String key = System.getenv("SUPABASE_KEY");
         String table = System.getenv("SUPABASE_TABLE");
-        String adminToken = System.getenv("ADMIN_TOKEN");
-        
-        return new SupabaseClient(url, key, table, token);
+        String adminToken = System.getenv("ADMIN_TOKEN");    
+        return new SupabaseClient(url, key, table, admintoken);
     }
 
     public boolean isConfigured() {
